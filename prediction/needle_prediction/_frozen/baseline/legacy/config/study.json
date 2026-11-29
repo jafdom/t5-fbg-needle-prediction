@@ -1,0 +1,11 @@
+{
+  "classification": "HYPOTHETICAL_SYNTHETIC_ONLY",
+  "units": {"length":"mm","time":"s","force":"N","EI":"N mm^2","K":"N/mm^2","C":"N s/mm^2","output_curvature":"1/m"},
+  "physics": {"EI":10000,"L":210,"K":0.001,"P":0.006,"C":0.00015,"density_kg_m3":6500,"diameter_mm":1},
+  "estimator": {"modes":3,"K0":0.0005,"P0":0.006,"memory_step_mm":5,"q_process_sd_mm":[0.025,0.01,0.005],"v_process_sd_mm_s":[0.08,0.03,0.015],"logK_process_sd":0.004,"logP_process_sd":0.003,"memory_process_sd_mm":0,"logK_initial_sd":0.7,"logP_initial_sd":0.4,"K_bounds":[0.00005,0.01],"P_bounds":[0.001,0.03]},
+  "observation": {"r_tip_mm":[72.5,112.5,152.5],"width_mm":5,"sigma_per_m":0.02,"correlation":0.25},
+  "protocol": {"depth_step_mm":1,"maximum_depth_mm":160,"speed_mm_s":10,"origins_mm":[40,60,80,100,120,140],"horizons_mm":[5,10,20],"development_seeds":[41001,41002,41003,41004,41005],"holdout_seeds":[42101,42102,42103,42104,42105]},
+  "reference": {"elements":80,"rod_segments":120,"max_newton_iterations":80,"equilibrium_residual_N":1e-8,"rod_gradient_Nmm":0.0001},
+  "manufacturing_assumed": {"tip_clearance_mm":10,"clamp_clearance_mm":30,"minimum_station_gap_mm":20},
+  "assumptions": ["measured carrier advance and planar dead lateral tip force", "material-local Kelvin-Voigt damping; convective tissue-rate model is a separate mechanism", "no fracture-force scaling or hardware control", "filter settings fixed before holdout comparison"]
+}

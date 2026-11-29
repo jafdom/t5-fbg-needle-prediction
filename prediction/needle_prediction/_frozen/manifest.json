@@ -1,0 +1,16 @@
+{
+  "schema": "PRED_R01_FROZEN_DEPENDENCIES_V1",
+  "files": {
+    "baseline/code/sim_c_filter.py": "60c0d99186224d4bbf5b3410ee13791f3f5401e12ed6c91755e727a10880e1f4",
+    "baseline/code/sim_b_model.py": "71d089e3aaab63ddb87bf68ab3ddc701d46b15373cba03b20dec0eb8f6d14565",
+    "baseline/legacy/code/legacy_mechanics.py": "671eebb9eb5fb15e8355e3aa5bb752d2fb473b4ceac1ff118146bd37c66f4b0a",
+    "baseline/legacy/code/joint_filter.py": "2ed9cbd3cef54ce3cf6eeabc0261e96bc230813a0b99886283045efcb1ebe3d5",
+    "baseline/legacy/code/study_filter.py": "411a397193cc39485a8e72870ed4b0a288604b8338e94df7a99df6cb5d01e6bc",
+    "baseline/legacy/code/physical_reference.py": "19905facd6813f32b49f6cf11212b97d227dc84fe26addf8286398c6d9a2147c",
+    "baseline/legacy/code/run_experiment.py": "d01a8cb1e77f803ba050409a27adb0babe21c871f6b6fae0962a1221375b37a6",
+    "baseline/legacy/config/study.json": "8fb698c61c1ec0544e306c3fe5136d5bec77b6572b6efafbacf6f2996a5b43cd",
+    "osa/bridge.py": "234c69b0e253898f89905ebaabce4f3291dce0fbe6ec0a11fb39ae4db06debe7"
+  },
+  "sim_c_archive_sha256": "8b120e5f0627021582be9d44a1071c27f61c135f97ba520664223786e89d7e75",
+  "origin": "SIM-C R01 approved-with-conditions; bridge parser from GUI candidate; no source edits"
+}

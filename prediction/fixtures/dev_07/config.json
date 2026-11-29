@@ -1,0 +1,58 @@
+{
+  "schema": "PRED_R01_CONFIG_V1",
+  "data_kind": "SYNTHETIC",
+  "method": "KP_JOINT",
+  "known": {
+    "physics": {
+      "C": 0.015442790469402017,
+      "EI": 16644.554487612935,
+      "L": 182.0,
+      "density_kg_m3": 6500.0,
+      "diameter_mm": 1.0
+    },
+    "noise_sigma_per_m": 0.01
+  },
+  "prior": {
+    "K0": 0.006,
+    "P0": 0.006116862934804785,
+    "K0_source": "frozen E0 BLIND constant; no truth class",
+    "P0_source": "frozen independent synthetic initial_P_N"
+  },
+  "contact": {
+    "kind": "LINEAR",
+    "ell_mm": 5.0,
+    "dc_mm": 0.0,
+    "load_time": "right",
+    "evidence": "E0_ASSUMED_CONTACT"
+  },
+  "observation": {
+    "station_ids": [
+      "near",
+      "middle",
+      "far"
+    ],
+    "r_tip_mm": [
+      72.5,
+      112.5,
+      152.5
+    ],
+    "width_mm": 5.0
+  },
+  "gap": {
+    "max_depth_mm": 2.0,
+    "max_time_s": 0.09864888985414202
+  },
+  "synthetic_speed_mm_s": 20.27392303103576,
+  "time_domain": "SYNTHETIC_PROTOCOL_SECONDS",
+  "D_task_mm": 100.0,
+  "D_valid_mm": 100.0,
+  "assumptions": {
+    "planar": true,
+    "active_rotation": false,
+    "forward_only": true,
+    "constant_future_speed": true
+  },
+  "evidence": {
+    "classification": "E0_SYNTHETIC_ONLY_NOT_PHYSICAL_CALIBRATION"
+  }
+}

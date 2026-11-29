@@ -1,0 +1,2 @@
+# Preserve bytes covered by the frozen model manifest.
+prediction/needle_prediction/_frozen/** -text

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "needle-prediction-r01"
+version = "1.4.0"
+description = "Offline causal adapter for the frozen SIM-C needle prediction core"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.5.3", "scipy==1.18.1"]
+
+[project.scripts]
+needle-predict = "needle_prediction.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["needle_prediction*"]
+
+[tool.setuptools.package-data]
+needle_prediction = ["_frozen/**/*.py", "_frozen/**/*.json"]
